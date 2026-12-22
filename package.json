@@ -1,0 +1,1 @@
+{"scripts":{"build":"tsc --noEmit && vite build"},"dependencies":{"react":"*","react-dom":"*","vite":"*","typescript":"*","@types/react":"*","@types/react-dom":"*"},"type":"module"}
